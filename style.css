@@ -666,3 +666,16 @@ footer { background: #071f37; color: #dfe9f1; }
  .announcement-fest-links>a{flex:1 1 135px;max-width:220px;min-width:0}
  .announcement-fest-links .announcement-label{width:100%;justify-content:center;font-size:.75rem;padding:.45rem .5rem;box-sizing:border-box}
 }
+
+/* Parish inquiry form */
+.parish-contact-section{max-width:900px;margin:auto;padding:40px 24px 64px;box-sizing:border-box;scroll-margin-top:110px}
+.parish-contact-form{padding:28px;border:1px solid #d9e0e7;border-radius:12px;background:#fff}
+.parish-contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.parish-contact-form label{display:block;margin-bottom:8px;font-weight:700;color:#173550}
+.parish-contact-form input:not([type=hidden]),.parish-contact-form textarea{width:100%;min-width:0;box-sizing:border-box;min-height:48px;padding:12px;border:1px solid #aebdcc;border-radius:5px;font:inherit;font-size:16px}
+.parish-contact-form textarea{resize:vertical}
+.parish-contact-form :is(input,textarea):focus-visible{outline:3px solid #c79b50;outline-offset:2px}
+.parish-contact-form p{font-size:.85rem;line-height:1.6}
+.parish-contact-form button{cursor:pointer}
+.parish-contact-form .parish-contact-honey{display:none!important}
+@media(max-width:640px){.parish-contact-section{padding:32px 16px 44px}.parish-contact-form{padding:20px 16px}.parish-contact-fields{grid-template-columns:1fr}.parish-contact-form button{width:100%}}

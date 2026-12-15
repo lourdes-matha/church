@@ -12,9 +12,10 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="origin">
     <title>Visit Us | Lourdes Matha</title>
     <meta name="description" content="Visit Lourdes Matha Syro-Malabar Catholic Church at 3739 Ypres Avenue in Windsor, Ontario.">
-    <link rel="stylesheet" href="style.css?v=20261215-private-whatsapp">
+    <link rel="stylesheet" href="style.css?v=20261215-inquiry">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
@@ -38,6 +39,29 @@
             <p class="visit-phone"><a href="tel:+14377349299"><i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Parish Priest</a></p>
         </div>
         <div class="map-container"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5901.803810313416!2d-82.9769835!3d42.301958500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883b2b8028578cf1%3A0x7e02827cde0a9936!2zUGFyb2lzc2UgU3QtSsOpcsO0bWU!5e0!3m2!1sen!2sca!4v1763343655098!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map showing Lourdes Matha Church in Windsor"></iframe></div>
+    </section>
+
+    <section class="parish-contact-section" id="send-message" aria-labelledby="message-title">
+        <h2 id="message-title">Send Us a Message</h2>
+        <p>Have a question? Send a message to our parish team.</p>
+        <p>Fields marked * are required.</p>
+        <form class="parish-contact-form" action="https://formsubmit.co/lourdemathachurchwindsor@gmail.com" method="POST" aria-describedby="message-privacy">
+            <input type="hidden" name="_subject" value="Lourdes Matha website enquiry">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="parish-contact-honey" aria-hidden="true">
+            <div class="parish-contact-fields">
+                <div><label for="contact-name">Name *</label><input id="contact-name" name="name" autocomplete="name" maxlength="120" required></div>
+                <div><label for="contact-email">Email *</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+                <div><label for="contact-phone">Phone (optional)</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+                <div><label for="contact-subject">Subject *</label><input id="contact-subject" name="subject" maxlength="150" required></div>
+            </div>
+            <label for="contact-message">Message *</label>
+            <textarea id="contact-message" name="message" rows="6" maxlength="5000" required></textarea>
+            <p id="message-privacy">Your details and message will be processed by FormSubmit and emailed to our parish team. Please avoid including sensitive personal information.</p>
+            <p>You will complete a CAPTCHA verification after selecting Send Message.</p>
+            <button class="button button-primary" type="submit">Send Message</button>
+        </form>
     </section>
 </main>
 <div id="footer-placeholder"></div>
