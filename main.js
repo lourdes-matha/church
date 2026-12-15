@@ -185,21 +185,18 @@ document.addEventListener("DOMContentLoaded", function() {
             });
 
             // Load Footer and inject data
-            loadComponent("#footer-placeholder", "footer.html", (data) => {
+            loadComponent("#footer-placeholder", "footer.html?v=20261215-private-whatsapp", (data) => {
                 document.querySelector('.copyright-church-name').textContent = data.nameFull;
                 document.getElementById('currentYear').textContent = new Date().getFullYear();
 
                 // Populate connect buttons and footer icons from data.json
                 const connectInstagram = document.querySelector('.connect-button.instagram');
-                const connectWhatsapp = document.querySelector('.connect-button.whatsapp');
                 const connectFacebook = document.querySelector('.connect-button.facebook');
 
                 if (connectInstagram) connectInstagram.href = data.socials.instagram;
-                if (connectWhatsapp) connectWhatsapp.href = data.socials.whatsapp;
                 if (connectFacebook) connectFacebook.href = data.socials.facebook;
 
                 document.querySelector('.social-icons a[aria-label*="Instagram"]').href = data.socials.instagram;
-                document.querySelector('.social-icons a[aria-label*="WhatsApp"]').href = data.socials.whatsapp;
                 document.querySelector('.social-icons a[aria-label*="Facebook"]').href = data.socials.facebook;
             });
 
