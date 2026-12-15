@@ -185,7 +185,7 @@ document.addEventListener("DOMContentLoaded", function() {
             });
 
             // Load Footer and inject data
-            loadComponent("#footer-placeholder", "footer.html?v=20261213-private-whatsapp", (data) => {
+            loadComponent("#footer-placeholder", "footer.html?v=20261215-private-whatsapp", (data) => {
                 document.querySelector('.copyright-church-name').textContent = data.nameFull;
                 document.getElementById('currentYear').textContent = new Date().getFullYear();
 

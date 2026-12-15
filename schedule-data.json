@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:08:16+00:00",
+  "updated_at": "2026-12-14T15:33:29+00:00",
   "records": [
     {
       "Date": "2026-10-06",
@@ -474,8 +474,17 @@
       "Date": "2026-12-20",
       "Time": "12:30",
       "Event": "Holy Qurbana",
-      "Details": "Catechism after Holy Qurbana",
+      "Details": "No Catechism",
       "Responsibility": "Ward 6 (Infant Jesus Unit)",
+      "Category": "Weekly",
+      "Link": ""
+    },
+    {
+      "Date": "2026-12-20",
+      "Time": "13:45",
+      "Event": "Confession",
+      "Details": "Confession after Holy Qurbana",
+      "Responsibility": "",
       "Category": "Weekly",
       "Link": ""
     },
