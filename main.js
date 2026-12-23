@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", function() {
             };
 
             // Load Navbar and inject data
-            loadComponent("#navbar-placeholder", "navbar.html?v=20260927-clean-update", (data) => {
+            loadComponent("#navbar-placeholder", "navbar.html?v=20261223-marriage", (data) => {
                 document.querySelector('.nav-brand span').textContent = data.nameShort;
 
                 const currentPage = window.location.pathname.split('/').pop() || 'index.html';
