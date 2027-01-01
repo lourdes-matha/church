@@ -6,7 +6,7 @@
   const pause = carousel.querySelector('[data-event-pause]');
   const live = carousel.querySelector('.event-slides');
   let current = 0, paused = false, timer, startX = null;
-  function stopped() { return paused || document.hidden; }
+  function stopped() { return slides.length < 2 || paused || document.hidden; }
   function restart() {
     clearInterval(timer);
     carousel.classList.toggle('is-paused', stopped());
